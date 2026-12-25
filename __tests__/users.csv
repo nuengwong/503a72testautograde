@@ -1,0 +1,3 @@
+name,telephone,email,role,password,createdAt,__v
+Admin,0999999999,admin@gmail.com,admin,$2b$10$1En1p1gyy7v6s.EtS1U9A.ThauvoGi8znW3Avdp5tnCra799iVwpG,2026-11-16T10:26:04.383Z,0
+User8,0888888888,user8@gmail.com,user,$2b$10$1En1p1gyy7v6s.EtS1U9A.ThauvoGi8znW3Avdp5tnCra799iVwpG,2026-11-16T10:26:04.383Z,0
