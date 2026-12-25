@@ -1,18 +1,18 @@
-const mongoose = require("mongoose");
+const mongoose = require('mongoose');
 
 const AppointmentSchema = new mongoose.Schema({
     apptDate: {
         type: Date,
         required: true
-    }, 
+    },
     user: {
         type: mongoose.Schema.ObjectId,
-        ref: "User",
+        ref: 'User',
         required: true
     },
     hospital: {
         type: mongoose.Schema.ObjectId,
-        ref: "Hospital",
+        ref: 'Hospital',
         required: true
     },
     createdAt: {
@@ -21,6 +21,4 @@ const AppointmentSchema = new mongoose.Schema({
     }
 });
 
-module.exports =
-  mongoose.models.Appointment ||
-  mongoose.model("Appointment", AppointmentSchema);
+module.exports = mongoose.model('Appointment', AppointmentSchema);
